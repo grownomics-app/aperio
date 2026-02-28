@@ -1,0 +1,22 @@
+/*
+Theme Name:  Aperio
+Theme URI:   https://github.com/grownomics-app/aperio
+Author:      Grownomics
+Author URI:  https://grownomics.com
+Description: WordPress theme converted from the Close CRM Webflow site. All visual assets are served from the original Webflow CDN. Template files map 1-to-1 with the original HTML pages found in the repository root.
+Version:     1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 8.0
+License:     GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: aperio
+Tags:        one-column, two-columns, custom-menu, featured-images, threaded-comments, full-width-template
+*/
+
+/*
+ * This file intentionally contains only the theme header above.
+ * All styling is loaded from the Webflow CDN via wp_enqueue_scripts()
+ * in functions.php. See aperio-theme/assets/ for any theme-specific
+ * overrides you wish to add later.
+ */
